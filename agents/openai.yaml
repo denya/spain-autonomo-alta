@@ -1,4 +1,4 @@
 interface:
   display_name: "Регистрация autónomo в Испании"
   short_description: "Пять шагов, помощь в браузере или проверка 036"
-  default_prompt: "Используй $spain-autonomo-alta и проведи меня по одному экрану от проверки NUSS до регистрации в AEAT и RETA. Я сам войду и подпишу."
+  default_prompt: "Используй $spain-autonomo-alta. Проведи меня по одному экрану через Modelo 036, затем RETA. Начни с текущего шага. Я сам войду и подпишу."

@@ -2,7 +2,7 @@
 
 **Для программистов, дизайнеров и консультантов, которые сами оказывают услуги компаниям.** Проверено 20 декабря 2026 года. Испанские названия оставлены как на порталах.
 
-**Обе регистрации можно сделать в один день.** Если номера соцстраха (NUSS) ещё нет, сначала получите его. Для обычного старта подайте в налоговую (AEAT) Modelo 036, затем оформите RETA в Importass. Так вы сможете взять код деятельности IAE из 036. Между подачами ждать не нужно.
+**Обе регистрации можно сделать в один день.** Проверка номера соцстраха (NUSS) — подготовительный шаг. Если номера нет, получите его до оформления RETA. Для обычного старта подайте в налоговую (AEAT) Modelo 036, затем оформите RETA в Importass. Importass сверяет дату и код IAE с налоговой. После получения квитанции 036 можно сразу открыть RETA. Ожидать решения по заявке ROI для перехода в Importass не нужно.
 
 Укажите в обоих заявлениях одну фактическую дату начала работы. Дата подачи может быть раньше. Например, если начинаете 15-го и до этого нет деловых операций, можно подать оба заявления 12-го и указать старт 15-го. Можно и 15-го до начала работы. [Правило Importass](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/Trabajo+Autonomo/guia) · [Срок подачи в RETA, ст. 32.3.1º](https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447#a32).
 
@@ -25,17 +25,17 @@
 
 1. Приготовьте NIE/NIF, разрешение на работу, Cl@ve или цифровой сертификат, телефон и email. Личный кабинет открывает сам заявитель либо уполномоченный представитель. Пароль, сертификат и коды подтверждения никому передавать не нужно.
 2. Проверьте NUSS в разделе *Área personal* на [сайте Importass](https://portal.seg-social.gob.es/wps/portal/importass/importass). Номер может уже быть после работы по найму или школьной страховки. Обозначение **NAF** относится к этому же номеру. Если номера нет, нажмите [Solicitar NUSS](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%2C+bajas+y+modificaciones/Altas+y+afiliacion+de+trabajadores/Solicitar+el+numero+de+la+Seguridad+Social), заполните данные удостоверения, контакты и домашний адрес. Сохраните подтверждение с номером. Без Cl@ve и сертификата доступен путь с фото документа и селфи. Без NUSS вход по SMS для этого шага недоступен.
-3. Подготовьте налоговый адрес, фактическое рабочее место, кадастровую ссылку (*referencia catastral*) и площадь жилья и кабинета, если он есть. Проверьте, что имя и NIF известны AEAT. Если сайт не узнаёт NIE, проверьте [постановку на общий налоговый учёт через 030](https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/tramites-censales-relacionados-datos-personales-domicilio/solicitar-alta-censo-obligados-tributarios.html). Она не заменяет 036.
+3. Сверьте налоговый адрес и, если требуется, *referencia catastral*. Подготовьте фактический адрес деятельности для Importass. Проверьте, что имя и NIF известны AEAT. Если сайт не узнаёт NIE, проверьте [постановку на общий налоговый учёт через 030](https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/tramites-censales-relacionados-datos-personales-domicilio/solicitar-alta-censo-obligados-tributarios.html). Она не заменяет 036.
 4. Запишите услугу из договора, страны клиентов **и поставщиков**, их статус и VAT ID, дату первой операции с ЕС. Учитывайте подписки на софт, хостинг и рекламу. Посмотрите, какая компания выставляет вам счёт.
 5. Для соцстраха понадобятся прогноз чистого дохода, данные о прежних периодах RETA и льготах, выбранная *mutua* и IBAN в [банке, который принимает списания TGSS](https://www.seg-social.es/descarga/es/225529). IBAN для соцстраха вводите прямо в Importass.
 
-**Пример для сверки.** Специалист из Барселоны пишет код на заказ для двух компаний вне ЕС. Доли выручки 60% и 40%. Работает из отдельного кабинета дома, закупок до старта нет, покупки только у испанских компаний без удержаний, сотрудников и аренды офиса нет. Его ориентир — IAE `763/2`, CNAE `6210`, IVA general, IRPF directa simplificada и авансы по Modelo 130. Пока ему не нужен ROI. Если он купит облачный сервис у ирландской компании как бизнес, вопрос о ROI возникнет ещё до этой покупки.
+**Пример для сверки.** Программист из Барселоны работает без постоянного помещения. Два независимых заказчика вне ЕС приносят по половине дохода. До старта нет закупок, авансов и выплат с удержаниями. После начала работы запланирована покупка облачного сервиса у ирландской компании для бизнеса. Ориентиры — IAE `763/2`, CNAE `6210`, IVA general, IRPF directa simplificada, авансы по Modelo 130 и запрос ROI до покупки. Если планы изменятся, заново проверьте необходимость ROI.
 
 ## 3. Откройте Modelo 036 и добавьте деятельность
 
 [Откройте страницу Modelo 036](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G322.shtml) и выберите **один** способ. [Форму 037 отменили 3 февраля 2025 года](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2025/capitulo-01-novedades-destacar-2025/modelo-037.html). Отдельно подавать 840 обычному физлицу, освобождённому от уплаты IAE, [не требуется](https://sede.agenciatributaria.gob.es/Sede/declaraciones-informativas-otros-impuestos-tasas/impuesto-sobre-actividades-economicas/que-modelo-declaracion-tengo-que-presentar.html).
 
-- **Первое открытие.** В блоке *Gestiones para personas físicas* выберите *Servicio tramitación modelo 036 (Censos WEB)* → *Alta inicial*. Помощник задаёт вопросы и формирует 036. Номера полей ниже удобно сверять в *Vista previa*.
+- **Первое открытие.** В блоке *Gestiones para personas físicas* выберите *Servicio tramitación modelo 036 (Censos WEB)*. Для себя в *Identificación* выберите *Actuar en nombre propio → Confirmar*. В окне *Instrucciones previas* нажмите *Continuar*. Если появится выбор процедуры, нужна *Alta inicial*. Вкладки помощника начинаются с *Datos identificativos* и *Domicilios*. Помощник задаёт вопросы и формирует 036. Номера полей ниже удобно сверять в *Vista previa*.
 - **Полная форма.** Выберите *Modelo 036. Cumplimentación y presentación telemática* → *En nombre propio* → *Confirmar*. Если появится вопрос про *modelo 036 simplificado*, выберите **No**, чтобы видеть полную форму. Так удобнее проверить ROI. Не путайте этот вопрос с выбором *estimación directa simplificada* для IRPF. Вариант *obtención en PDF para su impresión* ведёт к бумажной процедуре.
 
 ### Кто открывает и с каким адресом
@@ -46,7 +46,7 @@
 
 ### Чем вы занимаетесь
 
-В *Actividades* или **Página 4** нажмите **(+) Alta → Buscador de actividades**. Выберите раздел, введите описание или код, нажмите *Buscar*, затем *Seleccionar*. Проверьте результат в [официальном справочнике](https://www2.agenciatributaria.gob.es/static_files/common/internet/html/buscadorActividades.html). В *Detalle* есть соответствия CNAE и проверка налогов по профилю *Persona física → Sin actividad previa → Residente → Ver obligaciones*. Ответ о выплатах выберите по фактам из раздела 5.
+В Censos WEB откройте *Actividades* → **(+) Alta → Buscador de actividades**. В полной 036 на **Página 4** нажмите **Añadir registro**. Если страница недоступна, проверьте выбор `111` на первой странице при первоначальном открытии. Выберите раздел, введите описание или код, нажмите *Buscar*, затем *Seleccionar*. Проверьте результат в [официальном справочнике](https://www2.agenciatributaria.gob.es/static_files/common/internet/html/buscadorActividades.html). В *Detalle* есть соответствия CNAE и проверка налогов по профилю *Persona física → Sin actividad previa → Residente → Ver obligaciones*. Ответ о выплатах выберите по фактам из раздела 5.
 
 | Что сверить | Пример для самостоятельного программиста |
 |---|---|
@@ -59,12 +59,12 @@
 
 ### Где вы работаете
 
-Выберите соответствующий вариант для каждого места. Налоговая регистрация дома и указание рабочего помещения — два разных шага.
+В примере постоянного места деятельности нет. Для этого случая в *Nueva actividad* нужна первая таблица [La actividad se desarrolla fuera de un local determinado](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/manual-ayuda-censos-web/4-cumplimentacion-servicio-tramitacion-modelo-pf/4_1-alta-inicial/4_1_4-actividades/4_1_4_2-actividades/4_1_4_2_2-lugar-desarrollo-actividad/4_1_4_2_2_1-actividad-fuera-local-determinado.html). Удалённая работа сама по себе не определяет выбор. Если деятельность привязана к постоянному месту, сначала уточните подходящий вариант в AEAT.
 
-- **Постоянный офис или выделенный кабинет дома.** Выберите [En local determinado · directamente afecto](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/manual-ayuda-censos-web/4-cumplimentacion-servicio-tramitacion-modelo-pf/4_1-alta-inicial/4_1_4-actividades/4_1_4_2-actividades/4_1_4_2_2-lugar-desarrollo-actividad/4_1_4_2_2_2-actividad-local-determinado.html) → *Buscar dirección*. Скопируйте существующий адрес или добавьте новый. Для первого помещения [в форме](https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Ayuda_presentacion/Censos_WEB/Captura%2028.png) `412 bis/412` — индикатор и кадастровая ссылка, `413–421` — адрес, `422` — площадь объекта в м², `423` — доля, используемая для работы. Например, кабинет 12 м² в квартире 80 м² занимает 15%. Если указываете полную площадь объекта, это 80 м² и 15%. Если форма запрашивает площадь только кабинета, указывайте метры кабинета и долю его делового использования. Не уменьшайте одну и ту же площадь дважды. При сомнении проверьте единицы по подсказке или уточните у AEAT. Выберите `424` Alta и `425` дату. Долю нужно обосновать, она не даёт автоматического вычета всех расходов в том же проценте.
-- **Нет постоянного рабочего помещения**, например вы работаете на выезде у заказчиков. Выберите [Fuera de un local determinado](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/manual-ayuda-censos-web/4-cumplimentacion-servicio-tramitacion-modelo-pf/4_1-alta-inicial/4_1_4-actividades/4_1_4_2-actividades/4_1_4_2_2-lugar-desarrollo-actividad/4_1_4_2_2_1-actividad-fuera-local-determinado.html), `405` Alta, `406` дату, в блоке `411` провинцию и основной муниципалитет, если он есть. Одного факта удалённой работы для этого выбора недостаточно.
-
-Нажмите *Guardar* и проверьте, что она появилась в списке. Внесите все виды деятельности, которые начинаете до перехода к *Preguntas previas*. При изменении списка помощник задаст вопросы заново и пересчитает режимы.
+1. Нажмите **Alta** над колонками *Provincia*, *Municipio* и *Fecha*.
+2. Укажите *Fecha de alta* и провинцию. Муниципалитет заполните, если в основном работаете в одном городе. В примере это Barcelona. Для сверки PDF — `405` Alta, `406` дата и `411` место.
+3. Нажмите **Guardar** в строке места, затем ещё раз **Guardar** внизу карточки *Nueva actividad*. Проверьте, что запись появилась в списке.
+4. Внесите остальные виды деятельности до *Preguntas previas*. При изменении списка помощник задаст вопросы заново и пересчитает режимы.
 
 ## 4. Настройте IVA и решите, нужен ли ROI
 
@@ -140,12 +140,12 @@
 | Другим профессионалам, например независимому консультанту с retención | `701 / 721` | Modelo 111 |
 | Арендодателю городской недвижимости, если договор требует удержания | `702 / 722` | Modelo 115 |
 
-Аренда жилья с рабочим уголком требует проверки договора. Само указание домашнего адреса не включает Modelo 115. **Не ставьте `701` из-за удержания в собственном счёте заказчику.**
+В этом примере нет выплат, требующих удержаний. **Не ставьте `701` из-за удержания в собственном счёте заказчику.**
 
 ## 6. Проверьте и подайте 036
 
 1. В полной форме заполните *Lugar, fecha y firma*. Укажите место, дату подписания, в каком качестве подписываете, и ФИО. Дата подписания может быть раньше даты старта.
-2. Нажмите *Validar declaración*. Исправьте ошибки через *Ir al error*. Отдельно прочтите *Avisos*. Откройте *Vista previa*. В примере из раздела 2 должны получиться **111 · 763/2 · 424/425 · 500 Sí · 501 No · 502/503 · 510/511/512 · 609/650 · 600/602**. Если места или клиенты другие, сверьтесь с соответствующей веткой выше.
+2. Нажмите *Validar declaración*. Исправьте ошибки через *Ir al error*. Отдельно прочтите *Avisos*. Откройте *Vista previa*. В примере из раздела 2 должны получиться **111 · 763/2 · 405/406 и 411 · 500 Sí · 501 No · 502/503 · 510/511/512 · 582/584 · 609/650 · 600/602**. Если места или клиенты другие, сверьтесь с соответствующей веткой выше.
 3. Проверьте, что дата деятельности, начала IVA, режима IRPF и авансов при обычном старте согласованы. Убедитесь, что у вас есть основание для каждого Alta. При запросе ROI сверьте первую операцию в `584`. Если нужны исправления, вернитесь к полям. *Exportar* сохраняет данные для продолжения, *Vista previa* создаёт черновик.
 4. Когда всё проверено, в помощнике выберите *Presentar declaración*. В полной форме — *Firmar y Enviar*, затем *Conforme* и ещё раз *Firmar y Enviar*. [Официальная инструкция по электронной подаче](https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/presentacion-declaraciones-ayuda-tecnica/modelo-036/presentacion-electronica-modelo-036.html)
 5. Дождитесь **Su presentación ha sido realizada con éxito** и сохраните весь PDF, включая первую страницу с датой, номером регистрации, justificante и CSV. Прочтите, нет ли требования *Aportar documentación complementaria*. Если оно есть, приложите документы по номеру дела в указанный срок и проверьте результат. Отдельные действия вступают в силу только после проверки документов.
@@ -154,19 +154,25 @@
 
 ## 7. Зарегистрируйтесь в Seguridad Social
 
-Откройте [Importass → Alta en trabajo autónomo](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%2C+bajas+y+modificaciones/Altas+y+afiliacion+de+trabajadores/Alta_trabajo_autonomo) → **Solicitar alta**. Через приложение путь начинается в *Servicios → Altas, bajas y modificaciones → Afiliación y altas de trabajadores*. Вход *como apoderado* предназначен для представителя. [Руководство TGSS](https://revista.seg-social.es/-/guia-para-darte-de-alta-en-la-seguridad-social-como-trabajador-autonomo?redirect=%2F) описывает шесть шагов. Ниже они сгруппированы по смыслу. На экране ищите название поля, нумерация casillas относится только к AEAT.
+Откройте [Importass → Alta en trabajo autónomo](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%2C+bajas+y+modificaciones/Altas+y+afiliacion+de+trabajadores/Alta_trabajo_autonomo) → **Solicitar alta**. Через приложение путь начинается в *Servicios → Altas, bajas y modificaciones → Afiliación y altas de trabajadores*. Вход *como apoderado* предназначен для представителя. [Руководство TGSS](https://revista.seg-social.es/-/guia-para-darte-de-alta-en-la-seguridad-social-como-trabajador-autonomo?redirect=%2F) описывает шесть шагов. После входа в браузере прочитайте *Iniciar alta* и нажмите **Aceptar y continuar**. Далее идут шесть шагов. Нумерация casillas относится только к AEAT.
 
 ### 7.1. Fecha de inicio
 
 Укажите **реальный первый день работы**, при обычном старте тот же, что в 036. Если сайт показывает другую *fecha de efectos*, проверьте причину до подтверждения. При опоздании возможны начисления с первого дня месяца, потеря льгот и доплаты. Не меняйте дату для обхода предупреждения.
 
+При старте в середине месяца Importass может предложить выбор. *Cotizar desde la fecha de inicio de actividad* — начислять с даты начала, например с 20 по 31 декабря. *Cotizar el mes completo* — за весь месяц, в примере с 1 по 31 декабря. На показанном экране для первого варианта указано ограничение три раза в год. Проверьте период и последствия для выплат до выбора.
+
 ### 7.2. Actividades de autónomo
 
-- Для обычной самостоятельной работы выберите *Voy a trabajar por mi cuenta o negocio*. Если применим статус TRADE, используйте ветку *Trabajo con un cliente principal*. Проверьте статус до выбора, особенно если клиент иностранный и форма требует его испанский NIF.
-- В *Administración tributaria* выберите **Agencia Tributaria / AEAT** для общего режима. Введите IAE из 036. Если группа и раздел запрашиваются отдельно, в примере укажите **763** и **2**. Затем выберите CNAE по фактической работе и сверьте текст описания.
-- Укажите *domicilio de la actividad*. Сверьте его с рабочим местом в 036. Если есть несколько занятий, сообщите обо всех, используя при необходимости [Comunicar nueva actividad](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/altas%2C+bajas+y+modificaciones/bajas+y+modificaciones/comunicar_nueva_actividad). Регистрация RETA остаётся одна.
+- Для обычной самостоятельной работы выберите *Voy a trabajar por mi cuenta o en mi negocio*. Если применим статус TRADE, используйте ветку *Voy a trabajar con un cliente principal*. Проверьте статус до выбора, особенно если клиент иностранный и форма требует его испанский NIF.
+- Сначала найдите **CNAE**. Для программирования введите **6210**, нажмите лупу, выберите *Actividades de programación informática* и нажмите *Continuar*. Убедитесь, что описание совпало.
+- В следующем окне выберите **Agencia tributaria** для общей территории. В поле *Introduce el código IAE* введите **763**. Раздел 2 уже указан в 036. В этом поле пишутся только цифры, без точек и «/2».
+- **No hemos podido comprobar tus datos.** TGSS не нашла совпадения по дате и IAE. Проверьте именно поданную 036. Если это пока черновик, сначала завершите подачу в AEAT. При ошибке нажмите *Volver* и исправьте её. Если всё верно и сообщение предлагает *Continuar*, в нашем проходе эта кнопка открыла следующий экран. TGSS повторит запрос и может потребовать документы. При другом сообщении прочтите его условия.
+- В *¿Perteneces a algún colegio profesional?* отметьте *No es mi caso* только если действительно не состоите. Затем заполните *Domicilio de actividad* — тип улицы, название, номер, индекс и населённый пункт. Этот адрес нужен и при выборе *fuera de un local determinado* в 036. Если есть несколько занятий, сообщите обо всех, используя при необходимости [Comunicar nueva actividad](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/altas%2C+bajas+y+modificaciones/bajas+y+modificaciones/comunicar_nueva_actividad). Регистрация RETA остаётся одна.
 
 ### 7.3. Cuota y cotización
+
+Если открылось *Comunicación de otras actividades*, нажмите *Continuar*. На вводном экране после проверки информации — *Entendido, continuar*.
 
 **Rendimientos netos mensuales previstos.** Укажите среднемесячный прогноз чистого дохода от всех собственных видов деятельности. Сложите ожидаемые доходы без IVA до удержаний и вычтите допустимые расходы по IRPF. Для амортизируемой техники берите амортизацию за период. Взносы самого autónomo, если уже вычли, прибавьте обратно. Для обычного индивидуального случая учитывается общая корректировка 7%. Не вычитайте её дважды, если подсказка просит сумму до корректировки.
 
@@ -174,24 +180,30 @@
 
 **Base de cotización.** В [симуляторе Importass](https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio) выберите год и диапазон дохода. Сравните доступные базы и месячный взнос. Для меньшего текущего платежа можно выбрать минимум допустимого диапазона, более высокая база влияет на будущие выплаты. В обычном режиме после получения данных от налоговой возможны доплата или возврат.
 
+**Пример из браузера за декабрь 2026 года.** При прогнозе 3 300 €/мес. минимальная база показанного диапазона составила 1 519,61 €. Введите выбранную базу в поле над ползунком. Левый край шкалы может показывать минимум для всех диапазонов. Если в подсказке остался предыдущий год, сверьтесь с симулятором на нужный год.
+
 **Tarifa plana / cuota reducida.** Запросите льготу **в процессе alta**, если подходите и хотите её использовать. Обычно это первая регистрация либо перерыв не менее двух лет, а если раньше уже пользовались льготой — трёх. Проверьте отсутствие задолженности перед налоговой и соцстрахом. При одновременной работе по найму (*pluriactividad*) сравните доступные варианты льгот.
 
 - На 2026 год [Importass](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/Trabajo+Autonomo/guia) указывает **80 € плюс MEI**, на странице приведён ориентир **88,64 € в месяц**. Перед подтверждением смотрите сумму и период именно в своём расчёте. В примере на сайте есть расхождение в несколько центов с расчётом от минимальной базы 950,98 € при MEI 0,9%. Для другого года проверьте заново.
 - Льгота действует с даты вступления alta в силу и в течение следующих 12 полных календарных месяцев. Перед вторым периодом можно запросить ещё 12 месяцев, если прогноз годового чистого дохода ниже соответствующего годового SMI. Если период затрагивает два года, условие проверяется для каждого. Продление требует заявления **до начала второго периода**. [Статья 38 ter](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409#a3-5)
 
+**Deducciones → Incentivos al empleo autónomo.** Проверьте *Consulta los requisitos de cada deducción*. В примере выбрана *Tarifa plana*. После этого в *Aviso* база изменилась с 1 519,61 € на 950,98 €. Обе суммы — базы. Итоговый взнос ищите отдельно. На следующих экранах ответьте об особых обстоятельствах и совмещении с работой по найму. *No es mi caso* выбирают, только если вариант действительно не применим.
+
 **Mutua colaboradora y coberturas.** Выберите организацию из списка, которая будет вести страховые случаи и пособия. Сравните адрес ближайшего центра и удобство обращения. Проверьте предлагаемые покрытия. Если есть работа по найму или иной режим страхования, разберите доступные варианты перед выбором.
+
+В списке *Elige una opción* можно выбрать любую доступную mutua. В примере это Asepeyo. Если появилось *En estos momentos no podemos mostrarte tu cuota mensual aproximada*, расчёт не показан. На увиденном экране предлагались *Continuar* и *Volver*. Проверьте льготу в сводке, фактическое начисление — в квитанции TGSS.
 
 ### 7.4. Datos de contacto
 
-Сверьте мобильный номер и электронную почту. Проверьте, что вы сможете получить код и видеть уведомления.
+Сверьте email и мобильный. Для испанского номера префикс +34. Стационарный телефон необязателен. На нашем экране *Continuar* означает согласие получать информационные SMS и письма от Seguridad Social. Прочитайте текст и решите сами. Если придёт код, введите его только в Importass.
 
 ### 7.5. Domiciliación bancaria
 
-Введите IBAN для списания взносов. Если счёт чужой, заранее получите разрешение владельца и внесите его имя, тип и номер документа по запросу портала. Проверьте, что банк сотрудничает с TGSS именно по этому виду платежей. Обычно списание происходит в последний рабочий день месяца.
+Введите IBAN для списания взносов. Для испанского счёта — ES и 22 цифры без пробелов. В *¿Eres el titular de la cuenta?* ответьте **Sí**, если вы владелец или совладелец. Сверьте статус по банковскому документу. Одного права распоряжения счётом недостаточно. Для чужого счёта выберите **No**, укажите имя и DNI, NIE или NIF владельца и подтвердите полученное разрешение на списания. Проверьте, что банк сотрудничает с TGSS именно по этому виду платежей. Обычно списание происходит в последний рабочий день месяца.
 
 ### 7.6. Revisa los datos
 
-Сверьте имя, NUSS, дату начала и дату действия, категорию, IAE и CNAE, адрес, доход, базу, льготу и итоговую сумму, mutua, покрытие и последние цифры IBAN. Исправьте расхождения. Только после этого подтвердите alta и скачайте **justificante**. В разделе [Acreditación de alta, baja o modificaciones](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Acreditacion+de+tu+alta+o+baja+en+trabajo+autonomo) получите **resolución de alta en RETA**. При будущей дате ещё раз проверьте статус в день начала.
+Сверьте *Tus datos*, дату начала и *Cotizas desde*, вид деятельности, CNAE, IAE, адрес, прогноз дохода и базу. Проверьте *Deducciones solicitadas*, совмещение, mutua, контакты, владельца и IBAN. Если сумма взноса не показана, не считайте её подтверждённой. Для исправлений нажмите **Modificar** у нужного блока. Откройте *Leer declaración completa*. Здесь заканчивается демонстрация. При реальной подаче только сам заявитель или его уполномоченный представитель отмечает *Doy mi conformidad* и нажимает **Firmar y solicitar alta**. Дождитесь результата и скачайте **justificante**. В разделе [Acreditación de alta, baja o modificaciones](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Vida+laboral+e+informes/Informes+sobre+tu+situacion+laboral/Acreditacion+de+tu+alta+o+baja+en+trabajo+autonomo) получите **resolución de alta en RETA**. При будущей дате ещё раз проверьте статус в день начала.
 
 ## 8. Что учесть при старте в 2027 году
 
@@ -207,4 +219,4 @@
 - **ROI.** Отдельно зафиксируйте, требуется ли он, отправлен ли запрос, есть ли решение и результат VIES. Не считайте регистрацию подтверждённой до проверки.
 - **Первые отчёты.** Для обычного квартального варианта проверьте 303 по IVA, годовую 390 при наличии обязанности, 130 при авансах IRPF, 349 при соответствующих операциях внутри ЕС. Для собственных удержаний проверьте 111 и 115. Даже если квартал закончился через несколько дней после старта, проверьте первый срок.
 
-**Где сверить экран.** [Руководство Censos WEB](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/manual-ayuda-censos-web.html) · [Справочник AEAT по полям 036](https://sede.agenciatributaria.gob.es/Sede/Ayuda/guia-practica-declaracion-censal.html) · [Официальный бланк, приложение I, страницы 1, 2A и 4–7](https://www.boe.es/eli/es/o/2024/12/11/hac1526/dof/spa/pdf#page=7) · [Руководство Importass](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/Trabajo+Autonomo/guia). Номера взяты из официального бланка. Экраны после входа зависят от данных заявителя. Закрытую часть на новом заявителе не проходили.
+**Где сверить экран.** [Руководство Censos WEB](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/manual-ayuda-censos-web.html) · [Справочник AEAT по полям 036](https://sede.agenciatributaria.gob.es/Sede/Ayuda/guia-practica-declaracion-censal.html) · [Официальный бланк, приложение I, страницы 1, 2A и 4–7](https://www.boe.es/eli/es/o/2024/12/11/hac1526/dof/spa/pdf#page=7) · [Руководство Importass](https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/Trabajo+Autonomo/guia). Номера взяты из официального бланка. Экраны после входа зависят от данных заявителя. В браузере 20.12.2026 проверили поля полной 036, Censos WEB до карточки деятельности и все шесть шагов Importass до подписи. Последующие действия в помощнике AEAT и получение решений описаны по справке ведомств.
