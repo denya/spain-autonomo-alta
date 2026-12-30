@@ -1,26 +1,23 @@
 # Как открыть autónomo в Испании
 
-**[▶ Запустить в моём ChatGPT](https://chatgpt.com/?q=%D0%AF%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20aut%C3%B3nomo%20%D0%B2%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8.%20%D0%9E%D1%82%D0%BA%D1%80%D0%BE%D0%B9%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8E%20%D0%B8%20%D1%81%D0%BA%D0%B8%D0%BB%D0%BB%20%D0%BD%D0%B8%D0%B6%D0%B5.%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B8%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%BF%D0%BE%20%D1%88%D0%B0%D0%B3%D0%B0%D0%BC%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D1%83%D1%8E%20%D0%B8%20%D1%81%D0%BE%D1%86%D1%81%D1%82%D1%80%D0%B0%D1%85.%20%D0%9D%D0%B0%D1%87%D0%BD%D0%B8%20%D1%81%20%D0%BC%D0%BE%D0%B5%D0%B3%D0%BE%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0.%20%D0%94%D0%B0%D0%B2%D0%B0%D0%B9%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83%2C%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8%20%D0%BF%D0%BE-%D0%B8%D1%81%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%20%D0%B8%20%D0%BE%D0%B4%D0%BD%D0%BE%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5%20%D0%BF%D0%BE-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8.%20%D0%9B%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%B5%20%D0%B7%D0%B0%D0%BF%D1%80%D0%B0%D1%88%D0%B8%D0%B2%D0%B0%D0%B9.%20%D0%9F%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%8B%D0%B2%D0%B0%D1%8E%20%D1%8F.%0A%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F%20%E2%80%94%20https%3A%2F%2Fspain.denyamsk.com%2Faut-nomo-5-e924e2f66eb947d2bc123f4a44b8ed4c%0A%D0%A1%D0%BA%D0%B8%D0%BB%D0%BB%20%E2%80%94%20https%3A%2F%2Fraw.githubusercontent.com%2Fdenya%2Fspain-autonomo-alta%2Fmain%2FSKILL.md)** · [Пять шагов со скриншотами](https://spain.denyamsk.com/aut-nomo-5-e924e2f66eb947d2bc123f4a44b8ed4c)
+## Запуск
 
-Если ChatGPT открылся пустым, скопируйте запрос ниже и отправьте его в чат. Этот же текст можно использовать в Grok, Duet или Hermes. Если вы уже заполняете форму, добавьте название открытой вкладки.
+**[Открыть ChatGPT с готовым запросом](https://chatgpt.com/?q=%D0%9E%D1%82%D0%BA%D1%80%D0%BE%D0%B9%20%D0%BC%D0%BD%D0%B5%20aut%C3%B3nomo%20%D0%B2%20%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8.%20%D0%97%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%20%D1%81%D0%BA%D0%B8%D0%BB%D0%BB%20https%3A%2F%2Fraw.githubusercontent.com%2Fdenya%2Fspain-autonomo-alta%2Fmain%2FSKILL.md%20%D0%B8%20%D0%B5%D0%B3%D0%BE%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%20https%3A%2F%2Fraw.githubusercontent.com%2Fdenya%2Fspain-autonomo-alta%2Fmain%2Freferences%2Fbrowser.md.%20%D0%95%D1%81%D0%BB%D0%B8%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B5%D0%BD%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%20%D1%81%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B5%D0%B9%2C%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%B9%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8B%20%D0%B8%20%D0%B7%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D1%8F%D0%B9%20%D1%87%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D0%B8%D0%BA%D0%B8%20%D1%81%D0%B0%D0%BC.%20%D0%9D%D0%B0%D1%87%D0%BD%D0%B8%20%D1%81%20%D0%BC%D0%BE%D0%B5%D0%B3%D0%BE%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0.%20%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B8%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%82%D0%BE%2C%20%D1%87%D1%82%D0%BE%20%D0%BC%D0%B5%D0%BD%D1%8F%D0%B5%D1%82%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80.%20%D0%92%D1%85%D0%BE%D0%B4%2C%20%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%B8%20%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D1%83%20%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D0%BC%D0%BD%D0%B5.%20%D0%95%D1%81%D0%BB%D0%B8%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B0%20%D0%BD%D0%B5%D1%82%2C%20%D0%B4%D0%B0%D0%B9%20%D0%BE%D0%B4%D0%B8%D0%BD%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D0%BA%D0%BB%D0%B8%D0%BA.)** · [Гайд со скриншотами](https://spain.denyamsk.com/autonomo-5-e924e2f66eb947d2bc123f4a44b8ed4c) · [Гайд StartupVisa Barcelona](https://startupvisa.barcelona/ru/digital-nomad/autonomo-registration)
+
+Включите доступный у вас режим с управлением браузером. Ссылка открывает запрос и сама доступ к браузеру не включает. В Claude in Chrome или Cowork, Codex и другом помощнике с Computer Use отправьте тот же запрос:
 
 ```text
-Я хочу открыть autónomo в Испании. Открой инструкцию и скилл ниже. Проведи меня по шагам через налоговую и соцстрах. Начни с моего экрана. Давай ссылку, название кнопки по-испански и одно действие по-русски. Личные данные не запрашивай. Подписываю я.
-Инструкция — https://spain.denyamsk.com/aut-nomo-5-e924e2f66eb947d2bc123f4a44b8ed4c
-Скилл — https://raw.githubusercontent.com/denya/spain-autonomo-alta/main/SKILL.md
+Открой мне autónomo в Испании. Запусти скилл https://raw.githubusercontent.com/denya/spain-autonomo-alta/main/SKILL.md и его браузерный маршрут https://raw.githubusercontent.com/denya/spain-autonomo-alta/main/references/browser.md. Если доступен браузер с управлением страницей, открывай официальные порталы и заполняй черновики сам. Начни с моего экрана. Уточни только то, что меняет выбор. Вход, личные данные и отправку оставь мне. Если браузера нет, дай один следующий клик.
 ```
 
-Входите в личные кабинеты и подписывайте заявления сами. Не отправляйте в чат сертификат, пароли, коды, NIE и IBAN.
+Если чат не прочитал файлы GitHub, приложите [пакет скилла](https://github.com/denya/spain-autonomo-alta/releases/latest). Для установленного навыка в Codex используйте `$spain-autonomo-alta`. Обычный чат и помощник без доступа к вкладке дают следующий шаг текстом.
 
-## Где зарегистрироваться
+С браузером помощник сам открывает нужные страницы и заполняет однозначные поля черновика. Заявитель проходит вход, вводит закрытые реквизиты и сам подписывает заявления. Если текущая вкладка уже открыта, работа начинается с неё.
 
-1. **В налоговой.** Подайте форму 036. Укажите, чем занимаетесь и когда начинаете работать. Скачайте декларацию с квитанцией.
-2. **В соцстрахе.** Откройте Importass и оформите регистрацию в RETA. Для этого понадобятся дата и код деятельности из 036. С даты начала работы вы платите ежемесячные взносы.
+## Что входит
 
-Обе заявки можно подать в один день до начала работы. Если у вас нет номера соцстраха, заранее запросите NUSS. В статье под видео есть список прямых ссылок.
+1. **NUSS**, если номера соцстраха ещё нет.
+2. **AEAT** — форма 036 через Censos WEB, квитанция и статус ROI при необходимости.
+3. **Importass** — alta в RETA, отчёт о статусе и решение о регистрации.
 
-## Пример подсказки
-
-Откройте **Actividades**. Нажмите **＋ Alta** над таблицей, затем **Buscador de actividades** справа от жёлтых полей.
-
-[Скилл](SKILL.md) · [Справочник по полям](references/alta-autonomo.md) · [Файлы для установки](https://github.com/denya/spain-autonomo-alta/releases/latest)
+[Скилл](SKILL.md) · [Браузерный маршрут](references/browser.md) · [Справочник по полям](references/alta-autonomo.md)
