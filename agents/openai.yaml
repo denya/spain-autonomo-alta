@@ -1,4 +1,4 @@
 interface:
-  display_name: "Регистрация autónomo в Испании"
-  short_description: "Регистрация в браузере, подсказки в чате или проверка 036"
-  default_prompt: "Используй $spain-autonomo-alta. Я хочу зарегистрироваться в Испании как autónomo. Начни с моего экрана. Открывай нужные официальные страницы и заполняй черновики сам, если доступен браузер. Вход, личные данные и отправку оставь мне."
+  display_name: "Register as autónomo in Spain"
+  short_description: "Prepare the 036 and RETA drafts in the browser"
+  default_prompt: "Use $spain-autonomo-alta to register me as autónomo in Spain. Use browser control or Computer Use to open the official portals, fill in the drafts and work through the steps on your own. Ask me only about details that matter for my registration. Pause for my review before each form is signed or submitted. Leave sign-in, private details, signing and submission to me."
