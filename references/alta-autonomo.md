@@ -205,7 +205,11 @@ Check your email and mobile number. For a Spanish number the prefix is +34. A la
 
 ### 7.5. Domiciliación bancaria
 
-Enter the IBAN for the contribution direct debit. For a Spanish account: ES and 22 digits with no spaces. In *¿Eres el titular de la cuenta?*, answer **Sí** if you are the holder or a joint holder. Check the status against a bank document. Authority to operate the account alone is not enough. For someone else's account, choose **No**, enter the holder's name and DNI, NIE or NIF, and confirm that you have obtained authorisation for the direct debits. Check that the bank works with TGSS for this specific type of payment. The debit usually takes place on the last working day of the month.
+Enter the IBAN for the contribution direct debit. For a Spanish account: ES and 22 digits with no spaces. In *¿Eres el titular de la cuenta?*, answer **Sí** if you are the holder or a joint holder. Check the status against a bank document. Authority to operate the account alone is not enough. For someone else's account, choose **No**, enter the holder's name and DNI, NIE or NIF, and confirm that you have obtained authorisation for the direct debits. The debit usually takes place on the last working day of the month.
+
+**RETA contributions.** Use an account at a [TGSS partner bank (official PDF)](https://www.seg-social.es/descarga/es/225529). The list dated 2 December 2026 includes the Spanish branches of N26 (ES IBAN) and Monzo, as well as Openbank, ING, Santander, BBVA, CaixaBank, Sabadell and Bankinter. Revolut and Wise do not appear in that list.
+
+**AEAT tax payments.** The [AEAT list for immediate debits (*cargo en cuenta*)](https://sede.agenciatributaria.gob.es/Sede/deudas-apremios-embargos-subastas/pagar-aplazar-consultar/listado-entidades-bancarias-adheridas.html) includes Revolut Spain, Openbank, ING, Santander and BBVA. N26 and Monzo do not appear in that list. When the form and deadline allow it, AEAT also offers [scheduled direct debit from a non-partner SEPA bank (*domiciliación*)](https://www.boe.es/buscar/act.php?id=BOE-A-2009-10326#a5bis). For forms that offer [payment by bank transfer](https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/pago-impuestos-deudas-tasas-ayuda-tecnica/pago-autoliquidaciones-mediante-transferencia-bancaria.html), select that option in the form and follow AEAT's payment reference and deadline. This transfer route is for accounts at non-partner banks.
 
 ### 7.6. Revisa los datos
 
